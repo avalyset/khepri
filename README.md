@@ -11,6 +11,10 @@ Khepri is a reproducible, per–bidding-zone carbon-intensity (CI) dataset and m
 
 The method is production-based and spans a data core, multi-year drift characterisation, and 96-hour per-zone forecasts. Per-zone Nordic carbon intensity is not new: Clauß et al. (2019, [doi:10.3390/en12071345](https://doi.org/10.3390/en12071345)) cover the Norwegian zones, Engstam et al. (2023, [doi:10.1016/j.enconman.2023.117458](https://doi.org/10.1016/j.enconman.2023.117458)) and Papageorgiou et al. (2020, [doi:10.1016/j.apenergy.2020.114981](https://doi.org/10.1016/j.apenergy.2020.114981)) the Swedish ones. What this artifact adds is an archived, versioned and independently recomputable series on a freely available factor base, covering 2021–2025; the cross-zone spread is narrower in Sweden (5.6–8.0 gCO2eq/kWh) than in Norway (16.7–30.7).
 
+## Citation
+
+Botten Nicolaysen, E. An open, reproducible per-bidding-zone carbon intensity dataset for Nordic power systems. Environmental Data Science 6 (2027), e1. https://doi.org/10.1017/eds.2026.10079
+
 ## What it replaces
 
 [codecarbon](https://github.com/mlco2/codecarbon) assigns a single static value of **18.0 gCO2eq/kWh to every Norwegian and Swedish bidding zone** (`nordic_emissions.json`, verified against v3.2.8). On the AR5 basis this file publishes, that value is wrong in both directions: too low for seven zones — about **2.2× too low for NO4** — and too high for SE3 (14.53) and SE4 (17.42). On codecarbon's *own* factor table the picture is one-directional: every one of the nine zones lands above 18.0, between 24.7 and 51.7, so there the placeholder is too low everywhere. The two statements are each true of their own basis and neither is true of the other; see [ADR-0009](docs/decisions/0009-baering-i-nevner-for-codecarbon.md). Khepri provides distinct, source-traceable per-zone values on both.
