@@ -22,7 +22,7 @@ repository-code: "https://github.com/avalyset/khepri"
 license: [Apache-2.0, CC-BY-4.0]
 version: "1.5.1"
 date-released: "2026-12-18"
-doi: 10.5281/zenodo.21042581
+doi: 10.5281/zenodo.25386640
 identifiers:
   - type: doi
     value: 10.5281/zenodo.21042581
@@ -45,6 +45,9 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.23101127
     description: Version 1.5.0 (corrected forecast and drift documents; CI values unchanged)
+  - type: doi
+    value: 10.5281/zenodo.25386640
+    description: Version 1.5.1 (fetch script and documented API queries)
   - type: other
     value: "arXiv:2608.29717"
     description: Preprint describing the method
