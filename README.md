@@ -60,7 +60,7 @@ pip install -r requirements.txt
 python -m pytest            # CI + forecast unit tests (tests add src/ to the path)
 ```
 
-The unit tests run without external data. To regenerate the published per-zone results, raw ENTSO-E *Actual Generation per Production Type* CSVs (one per zone-year) are required. They are not committed (see `.gitignore`); fetch them with `entsoe-py` using an ENTSO-E Transparency Platform API token, then point `KHEPRI_RAW` at the directory:
+The unit tests run without external data. To regenerate the published per-zone results, raw ENTSO-E *Actual Generation per Production Type* CSVs (one per zone-year) are required. They are not committed (see `.gitignore`); fetch them with [`fetch/fetch_a75.py`](fetch/fetch_a75.py) using an ENTSO-E Transparency Platform API token in `ENTSOE_API_KEY` (the exact API queries are documented in [`fetch/QUERIES.md`](fetch/QUERIES.md)), then point `KHEPRI_RAW` at the directory:
 
 ```bash
 export KHEPRI_RAW=/path/to/entsoe-csvs
