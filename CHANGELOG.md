@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.5.1 — 2026-12-18
+
+No CI figure changes; no code under `src/` changes.
+
+- Adds fetch/: the A75 fetch script, the original fetch code from 29.06.2026 and the documented API queries; NO1 and SE3 2025 reproduce byte-identically.
+  - `fetch/fetch_a75.py`: one script for all nine zones (EIC codes passed directly, A75/A16, UTC calendar year), writing to `KHEPRI_RAW`, with a fetch log of md5 and sha256 per file.
+  - `fetch/original-2026-06-29/`: the four pieces of code that fetched the published raw data, verbatim and sanitised, each with a header stating when it ran, what it wrote and how the md5 checks out.
+  - `fetch/QUERIES.md`: the exact API queries per zone and how they map to `KHEPRI_RAW`.
+- README: the Reproduce section points to `fetch/`.
+- `.zenodo.json` added (archive metadata); CITATION.cff `doi` is now the concept DOI until the 1.5.1 version DOI exists. The ADR list in the abstract now includes ADR-0014 and the proposed ADR-0017.
+
 ## 1.5.0 — 2026-10-02
 
 No CI figure changes: the 2025 per-zone values are bit-identical to 1.4.0 (baseline SHA256 `a86d8dd2…`).
